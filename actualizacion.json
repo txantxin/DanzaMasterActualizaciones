@@ -1,8 +1,8 @@
-{
-  "version": "1.0.38",
-  "fecha": "2026-11-25",
-  "urlDescarga": "https://github.com/txantxin/DanzaMasterActualizaciones/releases/download/v1.0.38/DanzaMaster_Update_1.0.38.zip",
-  "obligatoria": false,
-  "descripcion": "Colores por disciplina y trama en música; editor común de nombre de aula; corrección del selector Actual y Próximo.",
-  "sha256": "7bec113b8c8d704c43aa62012d1a8ab75e869fee35260f93c6d9a542b0253923"
+﻿{
+    "version":  "2.0.0",
+    "fecha":  "2026-12-06",
+    "urlDescarga":  "https://github.com/txantxin/DanzaMasterActualizaciones/releases/download/v2.0.0/DanzaMaster_Update_2.0.0.zip",
+    "obligatoria":  true,
+    "descripcion":  "Danza Master 2.0. Nueva interfaz, clases extraordinarias y eventos. Conserva los datos y la conexión de la academia.",
+    "sha256":  "2b96162bd505135adb32f4569262f81307b491bfac0db157067440a09730e485"
 }
