@@ -1,8 +1,8 @@
-﻿{
-    "version":  "2.0.0",
-    "fecha":  "2026-12-06",
-    "urlDescarga":  "https://github.com/txantxin/DanzaMasterActualizaciones/releases/download/v2.0.0/DanzaMaster_Update_2.0.0.zip",
-    "obligatoria":  true,
-    "descripcion":  "Danza Master 2.0. Nueva interfaz, clases extraordinarias y eventos. Conserva los datos y la conexión de la academia.",
-    "sha256":  "2b96162bd505135adb32f4569262f81307b491bfac0db157067440a09730e485"
+{
+  "version": "2.0.1",
+  "fecha": "2026-12-06",
+  "urlDescarga": "https://github.com/txantxin/DanzaMasterActualizaciones/releases/download/v2.0.1/DanzaMaster_Update_2.0.1.zip",
+  "obligatoria": true,
+  "descripcion": "Confirmación al cerrar la aplicación",
+  "sha256": "9f306edd9906bafa2a5f350cc954761a49fbb5ef66fc9692c1e41a9e6802465d"
 }
